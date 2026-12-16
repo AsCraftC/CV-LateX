@@ -1,21 +1,23 @@
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{black}
+\colorlet{firstnamecolor}{lastnamecolor}
 \nopagenumbers{}
 \usepackage[utf8]{inputenc}
 \usepackage[
     a4paper,
     left=5mm,
     right=5mm,
-    top=5mm,
-    bottom=0mm]{geometry}
+    top=8mm,
+    bottom=5mm]{geometry}
 \usepackage{enumitem}
 \usepackage{lmodern}
+\renewcommand{\baselinestretch}{1.05}
 
-\name{Cristóbal}{Contreras Beltrán}
+\name{Cristóbal Andrés}{Contreras Beltrán}
 
-\newcommand{\sectionMargin}{-3mm}
-\newcommand*{\customcventry}[7][.13em]{
+\newcommand{\sectionMargin}{-1mm}
+\newcommand*{\customcventry}[7][.25em]{
     \begin{tabular}{@{}l}
     {\bfseries #4} \
     {\itshape #3}
@@ -37,201 +39,223 @@
 
 \makecvtitle
 
-\vspace*{-11mm}
+\vspace*{-7mm}
 
 \begin{center}
-    \textbf{Software Engineer Degree | Frontend Developer \& IT support}
+    \textbf{Full-stack Developer | Frontend, Backend \& IT Leadership}
 \end{center}
 
 \vspace*{-7mm}
 
 \begin{center}
     \begin{tabular}{ c @{\hskip 1em} c @{\hskip 1em} c }
-        \faMobile \enspace +56 9 9518 2311
+        \faMobile   \enspace +56 9 9518 2311
         &
         \faEnvelope \enspace cristobal.contreras@outlook.cl
         &
-        \faHome \enspace Labranza, Chile (high mobility)
-    \\
+        \faHome     \enspace Labranza, Chile (open to relocation)
+    \end{tabular}
+
+    \vspace{0.5mm}
+
+    \begin{tabular}{ c @{\hskip 1.5em} c }
         \faLinkedin\enspace
         \href{https://www.linkedin.com/in/cristobal-contreras-beltran/}{\underline{/in/cristobal-contreras}}
         &
         \faGithub\enspace
-        \href{https://github.com/AsCraftC}{\underline{/AsCraftC}}
-        &
-        \faBehance\enspace
-        \href{https://www.behance.net/AsCraftC}{\underline{/AsCraftC}}
+        \href{https://www.github.com/AsCraftC}{\underline{/AsCraftC}}
     \end{tabular}
 \end{center}
 
-\vspace*{-10mm}
 
-\section{Profile}{
-  Frontend Developer with a strong background in \textbf{React}, \textbf{JavaScript}, \textbf{CSS}, \textbf{AstroJS}, and \textbf{UX/UI design}. Experienced in developing \textbf{responsive and user-friendly web applications}, integrating \textbf{RESTful APIs}, and implementing \textbf{modern frontend technologies}. Passionate about creating \textbf{efficient and aesthetically pleasing digital experiences}. Adept at working in \textbf{fast-paced environments}, collaborating with cross-functional teams, and continuously learning new technologies. In addition, I possess strong soft skills that allow me to help users to understand and resolve usability and/or technical issues. 
+\section{\texttt{\$ cat profile.md}}{
+    \hspace*{1.5em}Computer Engineer focused on \textbf{Frontend} development (\textbf{React}, \textbf{JavaScript}, \textbf{Astro}) with growing experience in \textbf{Backend} (\textbf{Spring Boot}, \textbf{Java}) and payment/hardware integrations. A year leading IT infrastructure and coordinating technical teams gave me a solid foundation in problem-solving under pressure and people management. Self-taught by nature: most of my stack —from UX/UI to AI-assisted automation— I learned outside the classroom, applying it directly to real projects. Today I integrate AI-assisted development workflows (TDD, SDD) to deliver faster, more reliable software without losing sight of the end-user experience.
 }
 
-\vspace*{\sectionMargin}
 
-\section{Technical Skills}{
-\begin{itemize}[label=\textbullet, noitemsep]
-  \item {\underline{\textbf{Programming Languages \& Frameworks:}} 
-    {JavaScript (ES6+)},
-    {React},
-    {HTML5},
-    {CSS3},
-    {SASS},
-    {Astro}
-    {Vue3},
-    {Java},
-    {Springboot},
-    {Flutter},
-    {Unity},
-    {Godot},
-    {SQL},
-    {Python},
-    {C\#},
-    {Arduino},
-    {LateX}
-  }
-  \item {\underline{\textbf{UI/UX Design Tools:}}
-    {Figma},
-    {Wireframing},
-    {Prototyping},
-    {Responsive design},
-    {User Centered Design (UCD)}
-  }
-  \item {\underline{\textbf{Web Development:}}
-    {RESTful API},
-    {Webpack},
-    {npm},
-    {SEO Optimization},
-    {Browser Testing \& Debugging},
-    {Accessibility (WCAG)}
-  }
-  \item {\underline{\textbf{Version Control \& Deployment:}}
-    {git},
-    {GitHub},
-    {git flow},
-    {Docker},
-    {IEEE-830} requirement documentation,
-    {UML},
-    {CI/CD}
-  }
-  \item {\underline{\textbf{Database:}}
-    {MySQL},
-    {PostgreSQL},
-    {MongoDB}
-  }
-  \item {\underline{\textbf{Other Technologies: }}
-    {Office 365}  
-    {VSCode},
-    {Android Studio},
-    {IntelliJ IDEA},
-    {Windows Administrator} (7, 10, 11),
-    {GNU/Linux} (Ubuntu, CentOS, ArchLinux, fedora, kali),
-    {Risk management}
-  }
-  \item {\underline{\textbf{Additional Skills: }}
-    {Encryption},
-    {Unit Test},
-    {Risk management},  
-    {Self-management},
-    {Class B} Driver License
-  }
-\end{itemize}}
+\section{\texttt{\$ cd skills/}}{
 
-\vspace*{\sectionMargin}
+    \newcommand{\skillcat}[2]{%
+        \item \texttt{\$ ls #1/}\\[1pt]
+        \hangindent=1.4em\hangafter=1 #2
+    }
 
-\section{Professional Experience}{
+    \begin{itemize}[label=\textbullet, itemsep=-2pt]
+
+        \skillcat{languages-frameworks}{
+            JavaScript (ES6+) \quad
+            React \quad
+            HTML5 \quad
+            CSS3 \quad
+            SASS \quad
+            Astro \quad
+            Vue3 \quad
+            Java \quad
+            Springboot \quad
+            SQL \quad
+            Python \quad
+            Flutter \quad
+            Arduino \quad
+            LaTeX
+        }
+
+        \skillcat{version-control}{
+            git \quad
+            GitHub \quad
+            git flow \quad
+            Docker \quad
+            CI/CD \quad
+            IEEE-830 documentation \quad
+            UML
+        }
+
+        \skillcat{web-development}{
+            REST API \quad
+            OAuth2 \quad
+            Payment integrations \quad
+            SSE \quad
+            Webpack \quad
+            npm \quad
+            SEO optimization \quad
+            Browser debugging \& testing \quad
+            Accessibility (WCAG) \quad
+            TDD \quad
+            SDD
+        }
+
+        \skillcat{databases}{
+            MySQL \quad
+            PostgreSQL \quad
+            MongoDB
+        }
+
+        \skillcat{ux-ui-design}{
+            Figma \quad
+            Wireframing \quad
+            Prototyping \quad Responsive
+            design \quad
+            User-centered design (UCD)
+        }
+
+        \skillcat{other-technologies}{
+            VSCode \quad
+            IntelliJ IDEA \quad
+            Windows Administration (7, 10 \& 11) \quad
+            GNU/Linux
+        }
+
+        \skillcat{additional-skills}{
+            Encryption \quad
+            Unit Testing \quad
+            Risk Assessment \& Management \quad
+            Self-management \quad
+            Class B Driver's License
+        }
+    \end{itemize}
+}
+
+\section{\texttt{\$ cd ../professional-experience/}}{
+\texttt{\$ cat helpcom.md}\\[2pt]
+\customcventry
+    {06/2025 ‐ present}
+    {{ \href{https://helpcom.cl/}{\underline{Helpcom}} }}
+    {Full-stack Developer,}
+    {Temuco, Chile}{}
+    {{\begin{itemize}[leftmargin=0.6cm, itemsep=2pt, label={\textbullet}]
+        \item Backend development (Spring Boot 3.5, Java 21-25) of payment integrations for POS terminals: Mercado Pago (OAuth, payment order management, error traceability and transactional backup) and RutPay (bank-grade security with IP validation and asymmetric keys), both researched and developed independently.
+        \item Onboarded onto two legacy systems already in production (accounting at 70\% and HR at 80\%) as a junior full-stack developer: assessing the state of the codebase, building new features and providing direct client support alongside the team.
+        \item Participated in the full frontend refactor of the accounting system, migrating from Node to React for performance; hands-on learning in deployment, CI/CD and AI-assisted automation.
+        \item Solo development, under a Product Owner's requirements, of a point-of-sale hardware management agent (scanner, receipt printer, cash drawer, scale), translating REST requests into device interactions and reporting events via SSE.
+        \item Applied AI-assisted development workflows (OpenSpec, Spec-Driven Development and TDD), orchestrating agents for planning, code generation, testing and documentation.
+    \end{itemize}}
+}
+
+\newpage
+
+\texttt{\$ cat tisol.md}\\[2pt]
   \customcventry
-  {02/2021 ‐ actual}
-  {\href{http://www.tisol.cl/}{\underline{ASESORIAS Y GESTIONES TECNOLOGICAS SPA}}}
-  {IT support,}
-  {La Araucania, Chile}
-  {}
-  {{\begin{itemize}[leftmargin=0.6cm, noitemsep, label={\textbullet}]
-      \item Diagnosed and repaired hardware and software issues for printers.
-      \item Configured and validated printer usage on \textbf{LAN networks}.
-      \item \textbf{Trained users} on printer equipment usability and best practices.
-      \item Optimized printer usage, increasing user productivity and reducing technical intervention needs.
-  \end{itemize}
-  }
-  }
+  {02/2021 ‐ present}
+  {{ \href{http://www.tisol.cl/}{\underline{TISOL}} }}
+  {Field Technician,}
+  {La Araucania, Chile}{}
+  {{\begin{itemize}[leftmargin=0.6cm, itemsep=2pt, label={\textbullet}]
+      \item Intermittent work ($\sim$9 periods, $\sim$1 cumulative year) providing regional technical coverage across 7 municipalities of La Araucanía (Toltén, Galvarino, Villarrica, Nueva Imperial, Carahue, Temuco and Padre Las Casas), managing close to 280 printing devices in hospitals, CESFAM and health centers.
+      \item Preventive maintenance that avoided replacing up to 70\% of the equipment fleet, extending its useful life to 6 years.
+      \item Response times under 1 day on-site and immediate over phone support, covering the area with a personal and company vehicle.
+      \item Equipment integrity checks and workstation connections through networking knowledge, serial ports and driver installation; shortcut setup and printing pre-configuration, plus staff training.
+  \end{itemize}}
+}
 
-  \vspace*{2mm}
+\vspace*{4mm}
 
-  \customcventry
+\texttt{\$ cat hospital-villarrica.md}\\[2pt]
+\customcventry
     {09/2024 ‐ 12/2024}
     {{ \href{https://www.araucaniasur.cl/index.php/hospital-de-villarrica/}{\underline{Villarrica Hospital}} }}
-    {IT support,}
+    {IT Support \textrightarrow\ Interim IT Department Head,}
     {Villarrica, Chile}{}
-    {{\begin{itemize}[leftmargin=0.6cm, noitemsep, label={\textbullet}]
-        \item \textbf{Optimized user experience} and streamlined daily tasks through effective configuration and repair of institutional equipment.
-        \item Enhanced employee comfort and efficiency by \textbf{configuring services, software, and office networks}.
-        \item Implemented agile response strategies for \textbf{immediate problem resolution} at operational points.
-        \item Expertly \textbf{administered, configured, and repaired Windows Office Systems} to ensure smooth operation.
+    {{\begin{itemize}[leftmargin=0.6cm, itemsep=2pt, label={\textbullet}]
+        \item Provided IT support coverage across both hospital buildings (old and new, ~115 beds, a care network serving over 100,000 residents of Villarrica, Pucón, Curarrehue and Loncoche).
+        \item As technician: installed network systems and workstations and repaired hardware/software on demand, resolving an average of 15 tickets a day.
+        \item Developed equipment monitoring solutions applying networking knowledge.
+        \item As interim department head: coordinated a team of 3 technicians, delegating cases and personally taking on complex incidents or covering staff rotations.
+        \item Managed infrastructure and attended to staff, escalating nationwide-scope system requests outside my jurisdiction to SSAS.
     \end{itemize}}
-  }
-
-  \vspace*{2mm}
-
-  \customcventry
-  {06/2023 ‐ 12/2023}
-  {\href{https://ideaufro.com/}{\underline{iDEAUFRO}}}
-  {Frontend Developer,}
-  {Temuco, Chile}{}
-  {{\begin{itemize}[leftmargin=0.6cm, noitemsep, label={\textbullet}]
-    \item Developed and maintained \textbf{Vue3-based web applications}, ensuring high performance and scalability
-    \item Gathered and analyzed \textbf{frontend project requirements} to ensure alignment with client needs.
-    \item Created \textbf{wireframes and prototypes in Figma}, iterating based on user feedback.
-    \item Designed and implemented interactive UI components, improving user experience and engagement.
-    \item Integrated \textbf{RESTful APIs} for seamless communication between frontend and backend services.
-    \item Deployed applications using Docker and optimized for cross-browser compatibility.
-  \end{itemize}}
-  }
 }
 
-\vspace*{\sectionMargin}
+\vspace*{4mm}
 
-\section{Education}
+\texttt{\$ cat ideaufro.md}\\[2pt]
+\customcventry
+    {06/2023 ‐ 12/2023}
+    {{ \href{https://ideaufro.com/}{\underline{iDEAUFRO}} }}
+    {Frontend Developer,}
+    {Temuco, Chile}{}
+    {{\begin{itemize}[leftmargin=0.6cm, itemsep=2pt, label={\textbullet}]
+        \item Gathered and analyzed frontend project requirements to align development with client needs.
+        \item Designed wireframes and interactive mockups in Figma (7 views) and iteratively developed the interface applying user-centered design principles (4 iterations), completing the end-to-end product design and flow.
+        \item Integrated backend services through RESTful APIs and deployed with Docker.
+        \item First formal experience in frontend development and UX/UI, building the technical foundations I apply today in my personal projects.
+    \end{itemize}}
+}
+}
+
+
+\section{\texttt{\$ cat ../education.md}}{
 \customcventry
     {2018-2023}
-    {\href{https://1drv.ms/b/c/13c8ae619d64655e/EV5lZJ1hrsgggBOHLAAAAAABHh9OZUbWLd2nx7PTa_OSsg?e=Fedmge}{\underline{Universidad de La Frontera}} }
-    {Ingeniería civil Informática (Software Engineering)}
+    { \href{https://1drv.ms/b/c/13c8ae619d64655e/EV5lZJ1hrsgggBOHLAAAAAABHh9OZUbWLd2nx7PTa_OSsg?e=Fedmge}{\underline{Universidad de La Frontera}} }
+    {Ingeniería Civil Informática (Software Engineering Degree)}
     {Temuco, Chile}
     {}{}
-    {Relevant Courses: 
-        Network Workshop, 
-        Computer Science 1 y 2, 
-        Databases 1 y 2, 
-        Requirements engineering,
-        Computer Auditing,
-        UX/UI design,
-        Cryptography and privacy,
-        Software quality management,
-        Project formulation and evaluation,
-        Information Security,
-        Internet of Things(IoT)
+    {Graduation track: professional internship (iDEAUFRO).
+
+    Relevant Courses:
+        {Databases 1 \& 2},
+        {Requirements Engineering},
+        {User Experience Design},
+        {Cryptography and Privacy},
+        {Software Quality} Management,
+        {Project Formulation and Evaluation},
+        {Information Security},
+        Internet of Things{(IoT)}
+}
 }
 
-\vspace*{\sectionMargin}
+\section{\texttt{\$ ls -la ../languages/}}{
+    \begin{tabular}{@{}l@{\hskip 1.2em}l@{\hskip 1.2em}l@{}}
+        \texttt{drwx\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}} & \texttt{native}    & \texttt{Spanish} \\
+        \texttt{d\mbox{-}\mbox{-}x\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}} & \texttt{b1}      & \texttt{English} \\
+        \texttt{drw\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}\mbox{-}} & \texttt{technical} & \texttt{English} \\
+    \end{tabular}
 
-\section{Certifications \& Online Courses}{
-\begin{itemize}[label=\textbullet, noitemsep]
-    \item Personal Cybersecurity Route (May. 2024) \href{https://1drv.ms/b/c/13c8ae619d64655e/EZYaMe6SBhJAshtvq4ORCQoBwWMYRerI4_xiuqXjORVd0w?e=I4tLqg}{\underline{Platzi}}
-    \item Git \& GitHub Professional course (Jun. 2024) \href{https://1drv.ms/b/c/13c8ae619d64655e/EXeQGPrTCjFDpmx8pCItVTwB-OS1r-tkKJbmgYnahuxtYg?e=akKEsU}{\underline{Platzi}}
-    % \item Learn Unity y C\# developing real games (May. 2024) - \underline{\color{blue}\href{https://www.udemy.com/}{Udemy}}
-    % \item Power BI TOTAL in 14 Days - Advance Data Analyst (May. 2024) \underline{\color{blue}\href{https://www.udemy.com/}{Udemy}}
-\end{itemize}
+    \small{* r=Reading, w=Writing, x=Spoken}
 }
 
-\vspace*{\sectionMargin}
+% Discreet footer (last page only, via \vfill) with synonyms/variants of
+% skills ALREADY declared in this CV (no new information added), for ATS purposes.
+\vfill
+\noindent\rule{\linewidth}{0.2pt}\\[1mm]
+{\scriptsize\color{gray}\textbf{Glossary of equivalent terms:} \textit{Spring Boot, REST API, Git, OAuth 2.0, Server-Sent Events, Test-Driven Development, Spec-Driven Development, User-Centered Design, Visual Studio Code, Vue 3, ES6, ECMAScript, HTML, CSS, Astro.js, Containers, Contenedores, Continuous Integration, Integración continua, Continuous Deployment, GitFlow, Unified Modeling Language, Node Package Manager, Search Engine Optimization, Web Content Accessibility Guidelines, Linux, Encryption, Cifrado, Unit Testing, Risk Management, Full-stack Developer, Payment Integration, Human Resources, Recursos Humanos.}}
 
-\section{Languages}
-\begin{tabbing}
-  \texttt{d----x} \hspace{1mm}\= \textbf{English} \hspace{1mm}\= [B1] \\
-  \texttt{drw--} \> \textbf{English} \> [Technical] \\
-  \texttt{drwx} \> \textbf{Español} \> [Native] \\
-  \** Linux Permissions Notation: r=Reading, w=Writing, x=Execute (Spoken)
-\end{tabbing}
 \end{document}
